@@ -4,8 +4,8 @@ title: "One-word .ai domains"
 type: dataset
 authors:
   - name: "Unique.domains"
-version: "2026-12-01"
-date-released: "2026-12-01"
+version: "2026-12-02"
+date-released: "2026-12-02"
 url: "https://unique.domains/tld/ai"
 repository-code: "https://github.com/UniqueDomains/ai-oneword-domains"
 license: CC-BY-4.0

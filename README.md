@@ -4,9 +4,9 @@
 
 1,000 real .ai one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [87,135 names on .ai](https://unique.domains/tld/ai); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [89,722 names on .ai](https://unique.domains/tld/ai); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-37,871 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,449 .ai sales in the last 12 months, median $798.
+39,740 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,448 .ai sales in the last 12 months, median $798.
 
 Live page: [unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=top_tld_page)
 
@@ -30,28 +30,28 @@ Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kagg
 
 The first 20 rows of the file, in the file's order.
 
-| domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| kanat.ai       | resell    | —              | —             | high           | low    | 5      |
-| chenille.ai    | resell    | —              | —             | high           | low    | 8      |
-| exuberantly.ai | available | $99.99         | $99.99        | high           | low    | 11     |
-| gongorist.ai   | available | $80            | $80           | high           | high   | 9      |
-| sculpt.ai      | resell    | —              | —             | high           | medium | 6      |
-| pizzamaker.ai  | available | $89.98         | $114.98       | high           | low    | 10     |
-| antepast.ai    | available | $79.98         | $79.98        | high           | low    | 8      |
-| sensors.ai     | resell    | —              | —             | high           | low    | 7      |
-| zettaampere.ai | available | $90            | —             | high           | low    | 11     |
-| halleluja.ai   | available | $90            | $79.98        | high           | low    | 9      |
-| beflood.ai     | available | $99.99         | $99.99        | high           | low    | 7      |
-| dodge.ai       | resell    | —              | —             | high           | low    | 5      |
-| ultralong.ai   | available | $99.99         | $99.99        | high           | high   | 9      |
-| twins.ai       | resell    | —              | —             | high           | low    | 5      |
-| championer.ai  | available | $90            | —             | high           | low    | 10     |
-| jaki.ai        | resell    | —              | —             | high           | low    | 4      |
-| coursers.ai    | available | $79.98         | $79.98        | high           | low    | 8      |
-| emea.ai        | resell    | —              | —             | high           | low    | 4      |
-| despatch.ai    | resell    | —              | —             | high           | low    | 8      |
-| epigraph.ai    | resell    | —              | —             | high           | low    | 8      |
+| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
+| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| kanat.ai        | resell    | —              | —             | high           | low    | 5      |
+| chenille.ai     | resell    | —              | —             | high           | low    | 8      |
+| exuberantly.ai  | available | $99.99         | $99.99        | high           | low    | 11     |
+| gongorist.ai    | available | $80            | $80           | high           | high   | 9      |
+| factographer.ai | available | $99.99         | $99.99        | high           | low    | 12     |
+| sculpt.ai       | resell    | —              | —             | high           | medium | 6      |
+| pizzamaker.ai   | available | $89.98         | $114.98       | high           | low    | 10     |
+| antepast.ai     | available | $79.98         | $79.98        | high           | low    | 8      |
+| sensors.ai      | resell    | —              | —             | high           | low    | 7      |
+| zettaampere.ai  | available | $90            | —             | high           | low    | 11     |
+| halleluja.ai    | available | $90            | $79.98        | high           | low    | 9      |
+| beflood.ai      | available | $99.99         | $99.99        | high           | low    | 7      |
+| dodge.ai        | resell    | —              | —             | high           | low    | 5      |
+| ultralong.ai    | available | $99.99         | $99.99        | high           | high   | 9      |
+| twins.ai        | resell    | —              | —             | high           | low    | 5      |
+| championer.ai   | available | $90            | —             | high           | low    | 10     |
+| jaki.ai         | resell    | —              | —             | high           | low    | 4      |
+| coursers.ai     | available | $79.98         | $79.98        | high           | low    | 8      |
+| emea.ai         | resell    | —              | —             | high           | low    | 4      |
+| despatch.ai     | resell    | —              | —             | high           | low    | 8      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 25,775 names in the live list today.
+- The files hold 1,000 rows of the 27,988 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 

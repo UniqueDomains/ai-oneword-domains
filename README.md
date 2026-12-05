@@ -1,18 +1,26 @@
-# Available .AI One-Word Domains
+# 42,615 Available One-Word .ai Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=top_home).
+42,615 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,436 .ai sales in the last 12 months, median $787.
 
-1,000 real .ai one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [91,987 names on .ai](https://unique.domains/tld/ai); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 42,615 names at unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ai-oneword-domains/stargazers)
 
-41,633 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,444 .ai sales in the last 12 months, median $795.
+**How many one-word .ai domains are still available?**
 
-Live page: [unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=top_tld_page)
+42,615 of the 93,130 .ai names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .ai domain cost?**
+
+Spaceship is the cheapest first year today at $79.98, and renews at $79.98.
+
+**What do .ai domains sell for?**
+
+3,436 .ai sales in the last 12 months, median $787.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [ai.csv](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.csv), 1,000 rows
 - [ai.json](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/ai-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| kanat.ai        | resell    | —              | —             | high           | low    | 5      |
-| chenille.ai     | resell    | —              | —             | high           | low    | 8      |
-| exuberantly.ai  | available | $99.99         | $99.99        | high           | low    | 11     |
-| gongorist.ai    | available | $80            | $80           | high           | high   | 9      |
-| lapidarian.ai   | available | $89.98         | $114.98       | high           | low    | 10     |
-| factographer.ai | available | $99.99         | $99.99        | high           | low    | 12     |
-| sculpt.ai       | resell    | —              | —             | high           | medium | 6      |
-| pizzamaker.ai   | available | $89.98         | $114.98       | high           | low    | 10     |
-| antepast.ai     | available | $79.98         | $79.98        | high           | low    | 8      |
-| sensors.ai      | resell    | —              | —             | high           | low    | 7      |
-| zettaampere.ai  | available | $90            | —             | high           | low    | 11     |
-| halleluja.ai    | available | $90            | $79.98        | high           | low    | 9      |
-| beflood.ai      | available | $99.99         | $99.99        | high           | low    | 7      |
-| dodge.ai        | resell    | —              | —             | high           | low    | 5      |
-| ultralong.ai    | available | $99.99         | $99.99        | high           | high   | 9      |
-| twins.ai        | resell    | —              | —             | high           | low    | 5      |
-| championer.ai   | available | $90            | —             | high           | low    | 10     |
-| jaki.ai         | resell    | —              | —             | high           | low    | 4      |
-| coursers.ai     | available | $79.98         | $79.98        | high           | low    | 8      |
-| emea.ai         | resell    | —              | —             | high           | low    | 4      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| aaas.ai           | resell    | —              | —             | low    | 4      |
+| aae.ai            | resell    | —              | —             | low    | 3      |
+| abigails.ai       | available | $92.98         | —             | low    | 8      |
+| abirritants.ai    | available | $92.98         | —             | low    | 11     |
+| abjudging.ai      | available | $79.98         | $79.98        | low    | 9      |
+| ablesplain.ai     | available | $99.99         | $99.99        | low    | 10     |
+| absolutionary.ai  | available | $79.98         | $79.98        | high   | 13     |
+| absolvers.ai      | available | $92.98         | —             | low    | 9      |
+| absorptiometry.ai | available | $89.98         | $114.98       | high   | 14     |
+| abstractly.ai     | resell    | —              | —             | low    | 10     |
+| abyss.ai          | resell    | —              | —             | low    | 5      |
+| academicians.ai   | available | $89.98         | $114.98       | low    | 12     |
+| accept.ai         | resell    | —              | —             | low    | 6      |
+| accounted.ai      | resell    | —              | —             | low    | 9      |
+| accumulated.ai    | resell    | —              | —             | low    | 11     |
+| acetin.ai         | available | $90            | $99.99        | low    | 6      |
+| acidophobia.ai    | available | $92.98         | —             | low    | 11     |
+| acidulates.ai     | available | $92.98         | —             | low    | 10     |
+| adiaphoristic.ai  | available | $90            | $99.99        | low    | 13     |
+| affirms.ai        | available | $80            | $80           | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 29,264 names in the live list today.
+- The files hold 1,000 rows of the 31,785 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 

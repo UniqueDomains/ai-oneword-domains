@@ -1,14 +1,16 @@
-# 47,469 Available One-Word .ai Domains
+# 50,584 Available One-Word .ai Domains
 
-47,469 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,459 .ai sales in the last 12 months, median $800.
+50,584 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,455 .ai sales in the last 12 months, median $799.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 47,469 names at unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.json) • [.com list (5,574 available)](https://github.com/UniqueDomains/com-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ai-oneword-domains/stargazers)
+**[See all 50,584 names at unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.json) • [.com list (6,376 available)](https://github.com/UniqueDomains/com-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ai-oneword-domains/stargazers)
+
+[![The table of one-word .ai domains on Unique.domains, as a member sees it](assets/product-table.png)](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_picture)
 
 **How many one-word .ai domains are still available?**
 
-47,469 of the 98,756 .ai names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+50,584 of the 102,249 .ai names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .ai domain cost?**
 
@@ -16,7 +18,7 @@ Spaceship is the cheapest first year today at $79.98, and renews at $79.98.
 
 **What do .ai domains sell for?**
 
-3,459 .ai sales in the last 12 months, median $800.
+3,455 .ai sales in the last 12 months, median $799.
 
 ## Download
 
@@ -58,8 +60,8 @@ The first 20 names of the file in alphabetical order.
 | adultwear.ai      | available | $79.98         | $79.98        | low    | 9      |
 | affirms.ai        | available | $80            | $80           | low    | 7      |
 | afterguard.ai     | resell    | —              | —             | low    | 10     |
-| agsm.ai           | available | $79.98         | $79.98        | low    | 4      |
 | aguti.ai          | available | $90            | —             | low    | 5      |
+| ailurophile.ai    | available | $79.98         | $79.98        | low    | 11     |
 
 ## What is in the data
 
@@ -78,7 +80,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 38,435 names in the live list today.
+- The files hold 1,000 rows of the 41,709 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 

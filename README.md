@@ -1,16 +1,16 @@
-# 98,720 Available One-Word .ai Domains
+# 102,533 Available One-Word .ai Domains
 
-98,720 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,317 .ai sales in the last 12 months, median $809.
+102,533 one-word .ai names are free to register today. Cheapest first year $79.98 at Spaceship, renewal $79.98 there. 3,300 .ai sales in the last 12 months, median $809.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 98,720 names at unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ai-oneword-domains/stargazers)
+**[See all 102,533 names at unique.domains/tld/ai](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ai-oneword-domains/raw/main/ai.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ai-oneword-domains/stargazers)
 
 [![The table of one-word .ai domains on Unique.domains](assets/product-table.png)](https://unique.domains/tld/ai?utm_source=github&utm_medium=referral&utm_campaign=repo_ai_oneword_domains&utm_content=first_picture)
 
 **How many one-word .ai domains are still available?**
 
-98,720 of the 155,071 .ai names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+102,533 of the 159,085 .ai names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .ai domain cost?**
 
@@ -18,7 +18,7 @@ Spaceship is the cheapest first year today at $79.98, and renews at $79.98.
 
 **What do .ai domains sell for?**
 
-3,317 .ai sales in the last 12 months, median $809.
+3,300 .ai sales in the last 12 months, median $809.
 
 ## Download
 
@@ -47,11 +47,11 @@ The first 20 names of the file in alphabetical order.
 | abecedary.ai      | available | $90            | —             | low    | 9      |
 | abirritants.ai    | available | $92.98         | —             | low    | 11     |
 | abjudging.ai      | available | $79.98         | $79.98        | low    | 9      |
-| ablesplain.ai     | available | $99.99         | $99.99        | low    | 10     |
-| absorptiometry.ai | available | $89.98         | $114.98       | high   | 14     |
+| absorptiometry.ai | available | $79.98         | $79.98        | high   | 14     |
 | abyss.ai          | resell    | —              | —             | medium | 5      |
 | acaridian.ai      | available | $80            | $80           | low    | 9      |
 | accoutre.ai       | available | $99.99         | $99.99        | low    | 8      |
+| acidopathy.ai     | available | $99.99         | $99.99        | low    | 10     |
 | acidulates.ai     | available | $92.98         | —             | low    | 10     |
 | acnistin.ai       | available | $99.99         | $99.99        | low    | 8      |
 | acrocarp.ai       | available | $99.99         | $99.99        | low    | 8      |
